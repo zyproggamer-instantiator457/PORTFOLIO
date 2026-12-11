@@ -1,0 +1,291 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #5bb450; 
+    color: #000000;             
+    font-family: 'Inter', 'Helvetica Neue', sans-serif;
+}
+
+.topper {
+    background: #000000;       
+    color: white;
+    font-size: 0.625rem;      
+    padding: 0.75rem;
+    text-align: center;
+    letter-spacing: 0.25rem;
+    font-weight: 700;
+}
+
+.divider {
+    color: #39ff14;            
+    margin: 0 0.6rem;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.8rem 5%;        
+    background: white;
+    border-bottom: 0.0625rem solid #eeeeee; 
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 1.5rem;
+    letter-spacing: -0.0625rem;
+}
+
+.logo span {
+    color: #39ff14;           
+}
+
+.topbar nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-left: 1.8rem;
+    letter-spacing: 0.125rem;
+}
+
+.hero-brand {
+    padding: 5rem 5%;
+    min-height: 80vh;          
+    display: flex;
+    align-items: center;
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 2.5rem;
+    width: 100%;
+    max-width: 81.25rem; 
+    margin: 0 auto;
+}
+
+.intro {
+    font-size: 0.7rem;
+    color: white;
+    letter-spacing: 0.3125rem;
+    margin-bottom: 1rem;
+}
+
+.main-title {
+    font-size: 12vw;           
+    line-height: 0.85;
+    font-weight: 900;
+    letter-spacing: -0.125rem;
+}
+
+.image-layer {
+    position: relative;
+    max-width: 22.5rem; 
+    justify-self: center;
+}
+
+.featured-photo {
+    width: 100%;
+    height: auto;
+    border: 0.0625rem solid #ddd;
+}
+
+img {
+    max-width: 100%; 
+    height: auto;   
+}
+
+.photo-accent {
+    position: absolute;
+    bottom: -1rem;
+    right: -1rem;
+    width: 100%;
+    height: 100%;
+    border: 0.1875rem solid #39ff14; 
+    z-index: -1;
+}
+
+.arsenal-hub {
+    padding: 6rem 5%;
+    background: lightgoldenrodyellow;       
+    color: black;
+}
+
+.hub-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.375rem;
+    color: #444;
+    text-align: center;
+    margin-bottom: 3.75rem;
+}
+
+.large-logo-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 3rem;
+    text-align: center;
+    width: 100%;
+}
+
+.tool-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.software-img {
+    width: 5rem; 
+    height: auto;
+    display: block;
+    margin: 0 auto 1.5rem;
+}
+
+.tool-card h3 {
+    font-size: 1.2rem;
+    letter-spacing: 0.1875rem;
+    margin-bottom: 0.6rem;
+}
+
+.tool-card span {
+    font-size: 0.6rem;
+    color: #666;
+    letter-spacing: 0.125rem;
+    text-transform: none;
+}
+
+.work-section {
+    padding: 6rem 5%;
+    background: #fcfcfc;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 0.125rem;
+    background: #5bb450;
+    align-self: center;
+}
+
+.project-box {
+    background: white;
+    line-height: 0; 
+}
+
+.project-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.footer-wrap {
+    background: #000000;       
+    color: white;
+    padding: 7.5rem 5%;
+    text-align: center;
+}
+
+.footer-wrap h2 {
+    font-size: 10vw;          
+    line-height: 0.9;
+    margin-bottom: 1.8rem;
+}
+
+.footer-mail {
+    color: #39ff14;            
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+.social-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.9375rem; 
+  flex-wrap: wrap; 
+  margin: 1.875rem 0;
+}
+
+.social-row a {
+  text-decoration: none;
+  color: inherit; 
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; 
+  font-weight: bold;
+}
+
+.contact-details {
+    font-size: 0.6rem;
+    color: #444;
+    margin-top: 1.25rem;
+    letter-spacing: 0.125rem;
+}
+
+.legal {
+    padding: 2.5rem;
+    text-align: center;
+    font-size: 0.6rem;
+    color: #222;
+    background: #000;
+    border-top: 0.0625rem solid #111;
+}
+
+@media screen and (min-width: 430px) {
+    .large-logo-grid {
+        grid-template-columns: 1fr 1fr; 
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (min-width: 720px) {
+    .topbar {
+        padding: 1.8rem 10%;   
+    }
+
+    .hero-container {
+        display: grid; 
+        grid-template-columns: 1.2fr 1fr; 
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .image-layer {
+        justify-self: end;
+        max-width: 20rem; 
+    }
+
+    .large-logo-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr; 
+        padding: 0 10%;
+    }
+
+    .main-title {
+        font-size: 8vw; 
+        line-height: 0.9;
+        letter-spacing: -0.125rem;
+    }
+
+    .footer-wrap h2 {
+        font-size: 6rem;       
+    }
+
+    .project-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr; 
+        gap: 0.25rem; 
+        background: #5bb450; 
+        padding: 0.25rem; 
+    }
+}
